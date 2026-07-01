@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>🔧 焊接模拟小游戏</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html, body {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            background: #1a1a2e;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Microsoft YaHei', 'PingFang SC', sans-serif;
+            /* 防止移动端双击缩放 */
+            touch-action: manipulation;
+            /* 禁止选中文字 */
+            -webkit-user-select: none;
+            user-select: none;
+        }
+        #game-container {
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 0 40px rgba(0, 180, 255, 0.25);
+        }
+        /* 移动端小屏适配 */
+        @media (max-width: 500px) {
+            #game-container {
+                border-radius: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="game-container"></div>
+
+    <!-- Phaser 游戏引擎 CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/phaser@3.60.0/dist/phaser.min.js"></script>
+
+    <!-- 游戏模块（按依赖顺序加载） -->
+    <!-- 1. 配置文件 -->
+    <script src="js/config.js"></script>
+    <!-- 2. 工具库 -->
+    <script src="js/utils/drawing.js"></script>
+    <!-- 3. 关卡数据 -->
+    <script src="js/data/levels.js"></script>
+    <!-- 4. 系统模块 -->
+    <script src="js/systems/SoundManager.js"></script>
+    <script src="js/systems/ComponentTray.js"></script>
+    <!-- 5. 场景（按流转顺序） -->
+    <script src="js/scenes/BootScene.js"></script>
+    <script src="js/scenes/MenuScene.js"></script>
+    <script src="js/scenes/GameScene.js"></script>
+    <script src="js/scenes/ResultScene.js"></script>
+    <!-- 6. 入口（最后加载，启动游戏） -->
+    <script src="js/main.js"></script>
+</body>
+</html>
