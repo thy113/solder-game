@@ -2,7 +2,7 @@
 
 > 一款面向物联网/电子工程学生的焊接教学模拟小游戏
 
-[![GitHub Pages](https://img.shields.io/badge/在线试玩-GitHub_Pages-blue)](https://你的用户名.github.io/solder-game)
+[![GitHub Pages](https://img.shields.io/badge/在线试玩-GitHub_Pages-blue)](https://thy113.github.io/solder-game)
 
 ## 🎮 游戏简介
 
